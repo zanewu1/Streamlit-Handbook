@@ -1,6 +1,6 @@
 # Streamlit App Deployment Handbook
 
-A repo show-casing easy public deployment of Streamlit app (using LightBGM model used in Kaggle Playground S5E9).
+A repo show-casing easy public deployment of Streamlit app (using LightBGM model trained for Kaggle Playground S5E9).
 
 
 ## Project Structure
@@ -99,7 +99,3 @@ Always use the virtual environment Python executable:
 ## Developer
 
 **Zane Zhe An Wu**
-
-## License
-
-This project is based on the Kaggle Playground Series Season 5 Episode 9 competition.

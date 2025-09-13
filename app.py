@@ -8,7 +8,8 @@ st.title("BPM Prediction App (created from Kaggle Playground-S5E9)")
 
 with st.sidebar:
     st.header('Data requirements')
-    st.caption('To predict with the model you need to upload a dataframe in csv format with ten columns/features')
+    st.caption('To predict with the model you need to upload a dataframe in csv format with ten columns/features: ' \
+                'id, MoodScore, RhythmScore, Energy, AcousticQuality, AudioLoudness, VocalContent, InstrumentalScore, LivePerformanceLikelihood, TrackDurationMs')
     with st.expander('Data format'):
         st.markdown(' - utf-8')
         st.markdown(' - separated by coma')
@@ -23,7 +24,7 @@ if 'clicked' not in st.session_state:
 def clicked(button):
     st.session_state.clicked[button] = True
 
-st.button("Let's get started", on_click = clicked, args = [1])
+st.button("Start now", on_click = clicked, args = [1])
 
 if st.session_state.clicked[1]:
     uploaded_file = st.file_uploader("Choose a file", type='csv')
