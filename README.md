@@ -2,6 +2,7 @@
 
 A repo show-casing easy public deployment of Streamlit app (using LightBGM model trained for Kaggle Playground S5E9).
 
+Public Domain Test: https://bpm-prediction.streamlit.app/
 
 ## Project Structure
 
